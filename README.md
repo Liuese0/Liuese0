@@ -4,8 +4,6 @@
   <img alt="Someday I'll make Yachiyo a reality. — building human-ish AI" src="./assets/banner-light.svg" width="100%">
 </picture>
 
-<p align="center">사람 같은 AI를 만들고 있습니다.</p>
-
 <p align="center">
   <a href="https://koestler.ai">
     <picture>
