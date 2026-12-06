@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="190" height="44" viewBox="0 0 190 44" role="img" aria-label="koestler.ai">
+<rect x="0.5" y="0.5" width="189" height="43" rx="22" fill="#ffffff" stroke="#d0d7de"/>
+<circle cx="26" cy="22" r="4" fill="#6366f1"/>
+<text x="42" y="27.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1f2328">koestler.ai</text>
+<path d="M150 28 L162 16 M154 16 H162 V24" stroke="#656d76" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
