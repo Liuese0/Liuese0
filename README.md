@@ -1,6 +1,6 @@
 ## Someday I'll make Yachiyo a reality.
 
-Building human-ish AI.
+Building human-ish AI.<br>
 사람 같은 AI를 만들고 있습니다.
 
 [koestler.ai](https://koestler.ai)
